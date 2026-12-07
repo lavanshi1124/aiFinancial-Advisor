@@ -41,7 +41,10 @@ export default function FinanceCharts({ profile, analysis, goalPlan }) {
 
   return (
     <div className="grid gap-5 lg:grid-cols-2">
-      <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
+      <div
+        className="exportable-chart rounded-2xl border border-slate-800/60 bg-slate-900/40 p-4 shadow-sm backdrop-blur"
+        data-chart-title="Income vs Expense"
+      >
         <h3 className="text-base font-semibold mb-3">Income vs Expense</h3>
         <div className="h-64">
           <ResponsiveContainer width="100%" height="100%">
@@ -55,7 +58,11 @@ export default function FinanceCharts({ profile, analysis, goalPlan }) {
           </ResponsiveContainer>
         </div>
       </div>
-      <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
+
+      <div
+        className="exportable-chart rounded-2xl border border-slate-800/60 bg-slate-900/40 p-4 shadow-sm backdrop-blur"
+        data-chart-title="Savings Growth Projection"
+      >
         <h3 className="text-base font-semibold mb-3">Savings Growth Projection</h3>
         <div className="h-64">
           <ResponsiveContainer width="100%" height="100%">
@@ -75,7 +82,11 @@ export default function FinanceCharts({ profile, analysis, goalPlan }) {
           </ResponsiveContainer>
         </div>
       </div>
-      <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
+
+      <div
+        className="exportable-chart rounded-2xl border border-slate-800/60 bg-slate-900/40 p-4 shadow-sm backdrop-blur"
+        data-chart-title="Debt Reduction Progress"
+      >
         <h3 className="text-base font-semibold mb-3">Debt Reduction Progress</h3>
         <div className="h-64">
           <ResponsiveContainer width="100%" height="100%">
@@ -90,7 +101,8 @@ export default function FinanceCharts({ profile, analysis, goalPlan }) {
           </ResponsiveContainer>
         </div>
       </div>
-      <div className="rounded-xl border border-slate-800 bg-slate-900 p-4">
+
+      <div className="rounded-2xl border border-slate-800/60 bg-slate-900/40 p-4 shadow-sm backdrop-blur">
         <h3 className="text-base font-semibold mb-3">Goal Completion</h3>
         <div className="h-64 flex items-center justify-center">
           <div className="w-full">

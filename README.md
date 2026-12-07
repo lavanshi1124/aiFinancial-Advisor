@@ -58,12 +58,16 @@ smart/
    - Required monthly savings
    - Progress tracking
    - Recommended strategy and risk level
-5. Interactive dashboard charts:
+5. Exportable reports:
+   - Download AI analysis as CSV or PDF
+   - Full report modal with preview + export options
+   - Dashboard export includes chart snapshots
+6. Interactive dashboard charts:
    - Income vs Expense
    - Savings projection
    - Debt reduction
    - Goal completion
-6. Responsive UI with sidebar navigation and dedicated pages:
+7. Responsive UI with sidebar navigation and dedicated pages:
    - Home
    - Financial Dashboard
    - Goal Planning
